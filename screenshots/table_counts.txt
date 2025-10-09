@@ -1,0 +1,5 @@
+hospitals	COUNT(*)
+hospitals	40
+doctors	100
+patients	603
+prescriptions	500

@@ -1,0 +1,7 @@
+* cc7b9a9 (HEAD -> main) Add export_db.sql for submission (mysqldump)
+* 4d892be Initial add: schema, load scripts, queries, README, AI assist statement
+* 7326210 (origin/main) Added Assignment 1 document
+* 714367d Added screenshot
+* 458b025 Update README.md
+* c65f78d Initial commit - hospital database project
+* 4fd6dc2 first commit
