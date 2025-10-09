@@ -1,0 +1,8 @@
+Student ID: 750094003
+GitHub Repository URL: https://github.com/rk621-code/hospital-db
+
+Submission: A single zip file containing the full contents of my GitHub repository, including the MySQL database and all project files.
+
+Declaration:
+I confirm that this is my own work, that my name does not appear in any of the documents, and that I have included my student ID 
+as required while following all submission guidelines.
