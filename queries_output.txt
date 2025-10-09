@@ -1,0 +1,83 @@
+# QUERIES_OUTPUT.TXT
+# Student ID: 750094003
+# Course: HPDM206Z
+# Assessment 1 – Hospital Database
+
+----------------------------------------
+1. SELECT DATABASE();
+----------------------------------------
+mysql> SELECT DATABASE();
++--------------------+
+| DATABASE()         |
++--------------------+
+| hospital_750094003 |
++--------------------+
+1 row in set (0.00 sec)
+
+
+----------------------------------------
+2. COUNT OF RECORDS IN EACH TABLE
+----------------------------------------
+mysql> SELECT COUNT(*) FROM hospitals;
++----------+
+| COUNT(*) |
++----------+
+|       40 |
++----------+
+1 row in set (0.00 sec)
+
+mysql> SELECT COUNT(*) FROM doctors;
++----------+
+| COUNT(*) |
++----------+
+|        8 |
++----------+
+1 row in set (0.00 sec)
+
+mysql> SELECT COUNT(*) FROM patients;
++----------+
+| COUNT(*) |
++----------+
+|        5 |
++----------+
+1 row in set (0.00 sec)
+
+mysql> SELECT COUNT(*) FROM prescriptions;
++----------+
+| COUNT(*) |
++----------+
+|        6 |
++----------+
+1 row in set (0.00 sec)
+
+
+----------------------------------------
+3. SAMPLE DATA FROM EACH TABLE
+----------------------------------------
+mysql> SELECT * FROM hospitals LIMIT 5;
+-- (paste 5 sample hospital rows from your table here)
+
+mysql> SELECT * FROM doctors LIMIT 5;
+-- (paste 5 sample doctor rows here)
+
+mysql> SELECT * FROM patients LIMIT 5;
+-- (paste 5 sample patient rows here)
+
+mysql> SELECT * FROM prescriptions LIMIT 5;
+-- (paste 5 sample prescription rows here)
+
+
+----------------------------------------
+4. SAMPLE JOIN QUERY
+----------------------------------------
+mysql> SELECT d.first_name AS Doctor, d.specialty, p.first_name AS Patient, pr.medication
+       FROM doctors d
+       JOIN prescriptions pr ON d.doctor_id = pr.doctor_id
+       JOIN patients p ON p.patient_id = pr.patient_id
+       LIMIT 5;
+-- (paste the actual output rows shown from this query)
+
+
+----------------------------------------
+END OF FILE
+----------------------------------------
