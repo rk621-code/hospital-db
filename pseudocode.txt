@@ -1,0 +1,33 @@
+Pseudocode for Hospital Database Project
+
+1. Initialize connection to MySQL database 'hospital_db'.
+
+2. Load CSV files:
+   - hospitals.csv
+   - doctors.csv
+   - patients.csv
+   - prescriptions.csv
+
+3. Create tables if they do not exist:
+   - hospitals (hospital_id, name, address, size, type, accreditation_status)
+   - doctors (doctor_id, name, specialty, hospital_id)
+   - patients (patient_id, name, dob, gender, doctor_id, address)
+   - prescriptions (prescription_id, patient_id, doctor_id, prescription_date, medication, dosage, notes)
+
+4. Insert records from each CSV file into their respective tables.
+
+5. Run SQL queries (in queries.sql) to:
+   - Retrieve doctors by hospital
+   - Retrieve prescriptions by patient
+   - Retrieve prescriptions by doctor
+   - Insert a new patient and retrieve their ID
+   - Find the doctor with the highest number of prescriptions
+   - List doctors in the largest hospital
+
+6. Generate output files:
+   - queries_output.txt → query results
+   - table_counts.txt → total rows per table
+
+7. Export the entire database as export_db.sql for backup or submission.
+
+8. Stage and push all updated files to GitHub for version control.
