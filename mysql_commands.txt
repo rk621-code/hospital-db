@@ -2,3 +2,14 @@
 INSERT INTO patients (person_id, name, date_of_birth, address, role, doctor_id)
 VALUES (1000, 'Sarah Taylor', '1990-05-15', '221B Baker Street, London', 'Patient', 15);
 SELECT person_id, name FROM patients WHERE person_id = 1000;
+
+
+-- Verification after running queries.sql
+SELECT COUNT(*) FROM hospitals;  -- 40
+SELECT COUNT(*) FROM doctors;    -- 8
+SELECT COUNT(*) FROM patients;   -- 6 (includes Sarah Taylor)
+SELECT COUNT(*) FROM prescriptions;  -- 6
+
+-- Verification of new patient entry
+SELECT person_id, name, date_of_birth, address, role, doctor_id 
+FROM patients WHERE person_id = 1000;
