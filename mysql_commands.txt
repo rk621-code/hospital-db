@@ -1,0 +1,4 @@
+-- Corrected Q4 insert: use an existing doctor_id (15) and explicit person_id 1000
+INSERT INTO patients (person_id, name, date_of_birth, address, role, doctor_id)
+VALUES (1000, 'Sarah Taylor', '1990-05-15', '221B Baker Street, London', 'Patient', 15);
+SELECT person_id, name FROM patients WHERE person_id = 1000;
